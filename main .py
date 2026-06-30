@@ -12,6 +12,7 @@ fare = 5.0
 
 if distance > 5:
 
+
     fare += (distance - 5) * 1.5
 
 if age < 18 or age > 60:
